@@ -1,0 +1,11 @@
+{
+  "name": "spec-kit-standard",
+  "owner": { "name": "spec-kit-standard" },
+  "plugins": [
+    {
+      "name": "spec-kit-standard",
+      "source": "./plugins/spec-kit-standard",
+      "description": "Spec Kit 공식 방식 준수 + 단계별 /clear 토큰 절약"
+    }
+  ]
+}

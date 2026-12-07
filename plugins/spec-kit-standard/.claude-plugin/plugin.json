@@ -1,0 +1,5 @@
+{
+  "name": "spec-kit-standard",
+  "version": "1.0.0",
+  "description": "Spec Kit(SDD) 프로젝트에서 공식 문서 방식을 그대로 따르고, 단계마다 /clear로 토큰을 아끼게 합니다. .specify/ 폴더가 있는 프로젝트에서는 세션 시작 때 스킬을 자동으로 불러오게 합니다."
+}
